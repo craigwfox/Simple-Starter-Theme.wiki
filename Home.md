@@ -1,3 +1,6 @@
+Welcome to the Simple Starter Theme Wiki!
+
+#Future Changes
 ## Features
 * add in code samples styling
 * add in comments
