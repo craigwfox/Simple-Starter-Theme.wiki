@@ -10,3 +10,4 @@ Welcome to the Simple Starter Theme Wiki!
 
 ## Tweaks
 * add byline to js
+* add uglify to grunt
