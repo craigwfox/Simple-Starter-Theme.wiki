@@ -9,6 +9,6 @@ Welcome to the Simple Starter Theme Wiki!
 * basic widget areas
 
 ## Tweaks
-* add byline to js
-* add uglify to grunt
-* change footer byline to simple starter theme
+* ~~add byline to js~~
+* ~~add uglify to grunt~~
+* ~~change footer byline to simple starter theme~~
