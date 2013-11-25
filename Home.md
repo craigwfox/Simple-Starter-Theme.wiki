@@ -7,9 +7,9 @@ Welcome to the Simple Starter Theme Wiki!
 * add come color options maybe
 * dopdown menus
 * basic widget areas
+* Basic Form Styles (Maybe make specific for gravity forms and contact form 7
 
 ## Tweaks
-* Basic Form Styles
 * ~~add byline to js~~
 * ~~add uglify to grunt~~
 * ~~change footer byline to simple starter theme~~
