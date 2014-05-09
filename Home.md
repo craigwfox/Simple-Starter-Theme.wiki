@@ -5,7 +5,7 @@ Welcome to the Simple Starter Theme Wiki!
 * add in code samples styling
 * add in comments
 * add come color options maybe
-* dopdown menus
+* ~~dopdown menus~~
 * basic widget areas
 * Basic Form Styles (Maybe make specific for gravity forms and contact form 7
 
