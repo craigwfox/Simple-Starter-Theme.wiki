@@ -8,6 +8,7 @@ Welcome to the Simple Starter Theme Wiki!
 * ~~dopdown menus~~
 * basic widget areas
 * Basic Form Styles (Maybe make specific for gravity forms and contact form 7
+* Add shortcode options to readme
 
 ## Tweaks
 * ~~add byline to js~~
