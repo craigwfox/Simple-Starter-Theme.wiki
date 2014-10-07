@@ -5,12 +5,12 @@ Welcome to the Simple Starter Theme Wiki!
 * add in code samples styling
 * add in comments
 * add come color options maybe
-* ~~dopdown menus~~
 * basic widget areas
 * Basic Form Styles (Maybe make specific for gravity forms and contact form 7
-* Add shortcode options to readme
 
 ## Tweaks
-* ~~add byline to js~~
-* ~~add uglify to grunt~~
-* ~~change footer byline to simple starter theme~~
+
+## ToDo / Fixes
+* add classes/styles for .wp-caption, .wp-caption-text, .sticky, .gallery-caption, .bypostauthor
+* register sidebars properly
+* Move shortcodes to a separate plugin and not part of the theme
