@@ -7,6 +7,8 @@ Welcome to the Simple Starter Theme Wiki!
 * add come color options maybe
 * basic widget areas
 * Basic Form Styles (Maybe make specific for gravity forms and contact form 7
+* removed grid shortcodes and move them to separate plugin
+* rework template for subpage template files (page.php, single.php, 404.php, etc)
 
 ## Tweaks
 
