@@ -13,4 +13,4 @@ Welcome to the Simple Starter Theme Wiki!
 ## ToDo / Fixes
 * add classes/styles for .wp-caption, .wp-caption-text, .sticky, .gallery-caption, .bypostauthor
 * register sidebars properly
-* Change Slide to Owl Carousel from Slidejs
+* Change Slide to [Owl Carousel](http://owlgraphic.com/owlcarousel/) from Slidejs
