@@ -1,14 +1,15 @@
 Welcome to the Simple Starter Theme Wiki!
 
 #Future Changes
-## V2.0 Features
+## V1.5 Features
 * better Styles for code samples
 * add in comments support
 * add come color options
 * basic widget areas
 * basic Form Styles (Maybe make specific for gravity forms and contact form 7)
-* Remove grid shortcodes and move them to separate plugin.
+* ~~Remove grid shortcodes and move them to separate plugin.~~
 * Rework template for subpage template files (page.php, single.php, 404.php, etc).
+* Add shortcode for anchor linking
 
 ## ToDo / Fixes
 * add classes/styles for .wp-caption, .wp-caption-text, .sticky, .gallery-caption, .bypostauthor
